@@ -2,7 +2,7 @@
 
 | [English (US)](README.md) | [简体中文](README_zh-CN.md) |
 
-这里有很多基岩版资源包！
+这里有很多基岩版行为包！
 
 # Crazy XP Bottle
 
