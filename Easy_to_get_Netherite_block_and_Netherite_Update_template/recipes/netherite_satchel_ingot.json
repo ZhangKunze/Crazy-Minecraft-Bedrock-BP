@@ -1,0 +1,26 @@
+{
+  "format_version": "1.19.40",
+  "minecraft:recipe_smithing_transform": {
+    "description": {
+      "identifier": "minecraft:netherite_satchel_ingot"
+    },
+    "tags": [
+      "smithing_table"
+    ],
+    "template": {
+      "item": "minecraft:netherite_upgrade_smithing_template"
+    },
+    "input": {
+      "item": "minecraft:diamond"
+    },
+    "result": {
+      "item": "minecraft:netherite_ingot",
+      "count": 1,
+      "tag": {
+        "display": {
+          "Name": "§6下界合金锭"
+        }
+      }
+    }
+  }
+}

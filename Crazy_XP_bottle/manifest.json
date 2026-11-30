@@ -1,0 +1,20 @@
+{
+  "format_version": 2,
+  "metadata": {
+    "product_type": "addon"
+  },
+  "header": {
+    "name": "Crazy XP bottle",
+    "description": "无序配方：1 根木棍 = 1 个经验瓶（一个经验瓶约从0到200级经验）。无实验、无脚本、无自定义物品，带 product_type 标记。\nBy ZKZLLPPAM",
+    "uuid": "9d3f7c18-2a46-4b9e-8c15-7e2a9b4d1f33",
+    "version": [1, 0, 4],
+    "min_engine_version": [1, 20, 0]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "4e8a1b52-6c39-4d7f-9024-5a1c8e3b7d66",
+      "version": [1, 0, 4]
+    }
+  ]
+}

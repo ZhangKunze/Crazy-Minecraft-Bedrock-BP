@@ -1,0 +1,20 @@
+{
+  "format_version": 2,
+  "metadata": {
+    "product_type": "addon"
+  },
+  "header": {
+    "name": "下界合金行囊",
+    "description": "两个木棍随心摆即可合成，一次掉出收纳袋+32下界合金锭+32下界合金块\nBy ZKZLLPPAM",
+    "uuid": "6b9a5a2e-5a5b-4d0b-9a5b-7f6b8c9d1e2a",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 20, 0]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "7c1b6b3f-6b6c-4e1c-8b6c-8a7d9e2f3b4c",
+      "version": [1, 0, 0]
+    }
+  ]
+}
